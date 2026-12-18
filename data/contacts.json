@@ -1,0 +1,8 @@
+{
+  "Maria": [
+    "John"
+  ],
+  "John": [
+    "Maria"
+  ]
+}

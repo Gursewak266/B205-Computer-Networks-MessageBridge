@@ -1,0 +1,42 @@
+2026-12-17 23:46:06,300 INFO TCP server listening on ('127.0.0.1', 56479)
+2026-12-17 23:46:06,324 INFO Connected Alice
+2026-12-17 23:46:06,339 INFO Connected Bob
+2026-12-17 23:46:06,356 INFO Connected Eve
+2026-12-17 23:46:06,385 INFO Routed text Alice -> Bob (0 bytes)
+2026-12-17 23:46:06,401 INFO Routed file Alice -> Bob (204800 bytes)
+2026-12-17 23:46:06,425 INFO Disconnected Bob
+2026-12-17 23:46:07,588 INFO Disconnected Alice
+2026-12-18 00:01:00,486 INFO TCP server listening on ('127.0.0.1', 5050)
+2026-12-18 00:01:23,180 INFO Connected Maria
+2026-12-18 00:01:48,410 INFO Connected John
+2026-12-18 00:02:59,591 INFO Routed text Maria -> John (0 bytes)
+2026-12-18 00:03:10,955 INFO Disconnected John
+2026-12-18 00:03:12,979 INFO Disconnected Maria
+2026-12-18 00:22:36,132 INFO Connected Maria
+2026-12-18 00:22:46,658 INFO Connected John
+2026-12-18 00:23:11,715 INFO Disconnected Maria
+2026-12-18 00:23:13,026 INFO Disconnected John
+2026-12-18 00:27:07,711 INFO Connected John
+2026-12-18 00:27:25,002 INFO Disconnected John
+2026-12-18 00:27:41,810 INFO Connected John
+2026-12-18 00:28:31,821 INFO Connected Maria
+2026-12-18 00:30:13,128 INFO Routed text John -> Maria (0 bytes)
+2026-12-18 00:30:41,393 INFO Disconnected Maria
+2026-12-18 00:30:42,408 INFO Disconnected John
+2026-12-18 00:30:46,272 INFO Connected John
+2026-12-18 00:30:50,698 INFO Connected Maria
+2026-12-18 00:31:32,314 INFO Routed text John -> Maria (0 bytes)
+2026-12-18 00:31:39,739 INFO Routed text Maria -> John (0 bytes)
+2026-12-18 00:32:28,063 INFO Routed file John -> Maria (54142 bytes)
+2026-12-18 00:33:38,205 INFO Routed file John -> Maria (49672 bytes)
+2026-12-18 00:34:51,864 INFO Disconnected Maria
+2026-12-18 00:38:36,224 INFO Connected Maria
+2026-12-18 00:38:48,221 INFO Routed file John -> Maria (49672 bytes)
+2026-12-18 07:17:37,202 INFO TCP server listening on ('127.0.0.1', 5050)
+2026-12-18 07:18:20,112 INFO Connected John
+2026-12-18 07:18:32,261 INFO Connected Maria
+2026-12-18 07:18:43,197 INFO Routed text John -> Maria (0 bytes)
+2026-12-18 07:18:51,701 INFO Routed text Maria -> John (0 bytes)
+2026-12-18 07:19:14,268 INFO Routed file Maria -> John (54142 bytes)
+2026-12-18 07:20:18,946 INFO Disconnected John
+2026-12-18 07:20:19,992 INFO Disconnected Maria
